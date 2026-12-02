@@ -35,3 +35,18 @@ Projects are proof of work. The aim is not many projects, it is a few that you c
 **Steps:** write a Dockerfile; run the container locally; add Docker Compose if there is more than one service; create a GitHub Actions workflow that on each push runs tests and lint, builds the image, and pushes it to a registry; then deploys to your VM or a managed service.
 **Deliverables:** Dockerfile, workflow file, a green pipeline badge in the README, a short note on how a failed build is handled.
 **Show in interviews:** container versus VM, image layers, why the pipeline is ordered the way it is, how you store secrets safely (never in the repo), and how you would roll back a bad release.
+
+## 5. P3: Business analysis with SQL and a dashboard
+
+**Build:** pick a public dataset (for example from Kaggle or India's open government data portal) about something you understand, such as sales, ride demand, student results or app reviews.
+**Steps:** write 3 business questions first; clean the data; answer each with SQL; build a dashboard in Excel or Power BI with 4 to 6 charts; write a one-page summary with findings and recommendations.
+**Deliverables:** the SQL file, the dashboard (screenshots and the file), and the one-page summary.
+**Show in interviews:** the question, the method, one surprising finding, and the decision someone could take from it. Say what the data could not tell you.
+
+## 6. P4: An AI assistant (RAG) with evaluation (the flagship)
+
+**Build:** a question-answering assistant over a set of documents (a college handbook, product manuals, or your own notes) that answers with sources.
+**Steps:** split documents into chunks; create embeddings and store them in a vector store; retrieve the best chunks for a question; ask the model to answer only from them and to say "I do not know" otherwise; wrap it in a small API; containerise it (P2); deploy it (P1).
+**The part that makes it stand out, evaluation:** write 20 to 30 test questions with correct answers; score correctness and whether each answer is supported by its sources; record the failures; change one thing (chunk size, prompt, number of chunks); re-run and compare.
+**Deliverables:** the repository, an evaluation table (before and after), a short "failure analysis", a cost and latency note, a privacy note (what data goes to which service), and a short demo video.
+**Show in interviews:** how you reduced hallucination, how you know it is better, and what you would do before putting it in front of real users.
