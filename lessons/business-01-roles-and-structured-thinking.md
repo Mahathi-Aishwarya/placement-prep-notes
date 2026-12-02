@@ -95,3 +95,56 @@ Sanity check: that is 0.15 samosas per person per day for the whole city. It sou
 A stronger answer also splits by **time of day** or by **type of seller** (street stalls, shops, restaurants) to show structure.
 
 **Common mistakes:** jumping into numbers without a structure, using odd numbers like 37%, forgetting to say assumptions aloud, and no sanity check.
+
+## 5. Product sense: a simple framework
+
+For "How would you improve X?" or "Design a feature for Y", use this order:
+
+1. **User:** who is it for? Pick **one** group (for example, college students).
+2. **Problem:** what are they trying to do, and what blocks them? List 2 or 3 pains and choose the biggest.
+3. **Solutions:** brainstorm 3 ideas. Pick one and say why (impact versus effort).
+4. **Metric:** how would you know it worked? Pick one **main metric** (for example, weekly active users) and one **guardrail metric** (something that must not get worse, like complaints or app crashes).
+5. **Risks and next step:** what could go wrong, and how would you test it first?
+
+**Worked example, in brief:** *Late deliveries on a food-delivery app.*
+- User: someone ordering dinner after work.
+- Problem: they do not know when the food will arrive, so they cannot plan.
+- Idea: show a live, honest arrival time with updates, plus an automatic credit when an order is more than 20 minutes late.
+- Metric: on-time rate and repeat orders (main); support tickets per 100 orders (guardrail).
+- Test: a small pilot in one area before a full launch.
+
+## 6. Questions that repeat in these interviews
+
+> Honest note: patterns reported by candidates, not any company's list.
+
+1. Tell me about yourself (see English Lesson 1).
+2. Why this role, and not development?
+3. Guesstimate: a count, a market size or a revenue.
+4. "How would you improve [a well-known app]?"
+5. "A metric fell by 20%. What would you do?"
+6. "Which product do you use daily, and what would you change?"
+7. A short case: a falling profit, a new market, a cost cut.
+8. Behavioural: a time you led, handled conflict, or dealt with an unclear task.
+9. Group discussion topics: technology and society, jobs and AI, startups, current affairs.
+
+## 7. Practice (30 minutes a day, write your answers)
+
+**Structure (draw an issue tree for each)**
+1. A restaurant's profit fell 20% in a quarter. Why?
+2. A bank wants to open 10 new branches. Should it?
+3. A learning app's daily active users dropped last week. What do you check?
+
+**Guesstimates (use the 5-step method, say your assumptions)**
+4. How many cups of tea are sold in a city of 2 million people in a day? (population-based)
+5. How many ATMs are there in a city of 1 million people? (usage-based)
+6. How many mobile recharges happen in a town of 500,000 in a month? (usage-based)
+7. What is the monthly revenue of a coaching centre with 400 students? (revenue-based)
+8. How many people will attend a college fest over 3 days? (event-based)
+
+**Product**
+9. Improve a video-calling app for college students.
+10. Pick a feature of an app you use. Define one main metric and one guardrail metric.
+
+**Habit:** pick one app each day. Write 5 lines: who uses it, the main problem it solves, one thing you would improve, and why.
+
+Answers are not given here, because they are your own thinking. After you try them, check each one: did you clarify, structure, say assumptions, and conclude?
