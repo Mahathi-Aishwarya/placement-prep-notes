@@ -133,3 +133,38 @@ A candidate gets 45% of the votes in a two-candidate election and loses by 400 v
 2. **Choose a convenient number** for the base (100 or the LCM).
 3. **Use factors** (1.2, 0.8...) instead of long arithmetic.
 4. **Sanity check:** is the answer sensible (bigger or smaller than the starting value, as expected)?
+
+---
+
+## 16. Extra rules (so nothing is missed)
+
+| Rule | Formula | Example |
+|---|---|---|
+| Up x%, then down x% | net change = -x^2 / 100 % | 10% -> -1%; 20% -> -4%; 30% -> -9% |
+| Price rises x%, keep spending the same | cut consumption by x/(100+x) x 100 % | Price +50% -> cut by 33 1/3% |
+| Price falls x%, keep spending the same | raise consumption by x/(100-x) x 100 % | Price -20% -> raise by 25% |
+| Chain: A is x% of B, B is y% of C | A is (x x y)/100 % of C | A is 20% of B, B is 50% of C -> A is 10% of C |
+| A is x% of B | A : B = x : 100 | A is 40% of B -> A : B = 2 : 5 |
+| x% of A = y% of B | A : B = y : x | 15% of A = 25% of B -> A : B = 5 : 3 |
+| Product changes (area = length x breadth) | a + b + ab/100 | Length +10%, breadth +10% -> +21% |
+| Two groups (Venn) | Both = A + B - Union; Neither = 100 - Union | |
+| Mixtures where one part stays fixed | new total = fixed quantity / new fraction | |
+| Pass/fail marks | difference in % of max = difference in marks | |
+
+## 17. Question types that repeat in campus tests
+
+> Honest note: companies change their papers every year, and I can't see their current question banks. These are the patterns that appear again and again in the numerical sections of TCS NQT, Infosys, Wipro, Accenture, Cognizant and Capgemini style tests. If you can solve every type below in under 90 seconds, you are covered for percentages.
+
+| # | Type | Typical wording | Key idea |
+|---|---|---|---|
+| 1 | Successive change | "price rises a%, then b%..." | multiply the factors |
+| 2 | Consumption vs price | "reduce consumption so expenditure stays the same" | x/(100+x) rule |
+| 3 | Income, expense, savings | "spends 70% of income; income and expense both rise..." | assume income = 100 |
+| 4 | Elections | "winner gets x% and wins by N votes" | margin = (2x - 100)% of total |
+| 5 | Pass/fail marks | "fails by 15 marks... another passes by 25 marks" | % difference = marks difference |
+| 6 | More/less than | "A is x% more than B; B is what % less than A?" | assume B = 100 |
+| 7 | Area/product change | "length +a%, breadth -b%" | a + b + ab/100 |
+| 8 | Equal percentages | "x% of A = y% of B" | A : B = y : x |
+| 9 | Venn percentages | "passed in both subjects..." | A + B - Both |
+| 10 | Mixture concentration | "water is 20% of 40 litres..." | the pure part stays constant |
+| 11 | Growth over years | "population grows r% a year for n years" | P (1 + r/100)^n |
