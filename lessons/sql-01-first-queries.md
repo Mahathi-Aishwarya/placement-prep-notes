@@ -211,3 +211,44 @@ Result: IT 232000.
 **The database works in this order:** `FROM` (find the table) -> `WHERE` (filter rows) -> `GROUP BY` (make groups) -> `HAVING` (filter groups) -> `SELECT` (pick columns) -> `ORDER BY` (sort) -> `LIMIT` (cut).
 
 This explains why `WHERE` cannot use an aggregate and why `HAVING` can.
+
+## 13. Common errors
+
+| Mistake | What happens | Fix |
+|---|---|---|
+| `WHERE salary = NULL` | Returns nothing | `WHERE salary IS NULL` |
+| Using double quotes for text | Error, or treated as a column name | Use single quotes: `'IT'` |
+| `WHERE COUNT(*) > 2` | Error | Use `HAVING COUNT(*) > 2` |
+| Selecting a column that is not grouped | Error in most databases | Add it to `GROUP BY` or aggregate it |
+| Missing comma between columns | Syntax error | `SELECT name, salary` |
+| Forgetting that `BETWEEN` includes both ends | Off-by-one answers | Test with the boundary values |
+
+## 14. Questions that repeat in interviews (and short answers)
+
+> Honest note: patterns reported by candidates, not any company's list.
+
+1. **WHERE vs HAVING?** `WHERE` filters rows before grouping; `HAVING` filters groups after, and can use aggregates.
+2. **COUNT(*) vs COUNT(column)?** `COUNT(*)` counts all rows; `COUNT(column)` counts only non-NULL values.
+3. **What is NULL? How do you test for it?** Unknown or missing, not zero. Use `IS NULL` or `IS NOT NULL`.
+4. **What is a primary key?** A column (or set of columns) that is unique and not NULL for each row.
+5. **DISTINCT vs GROUP BY?** Both can remove duplicates. `GROUP BY` also lets you compute aggregates for each group.
+6. **What is the order of execution?** FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY, LIMIT.
+7. **How do you get the top 3 salaries?** `ORDER BY salary DESC LIMIT 3` (the syntax differs by database).
+8. **Next lessons (do not worry yet):** JOINs, subqueries, "second highest salary", duplicates, `DELETE` vs `TRUNCATE` vs `DROP`, window functions.
+
+## 15. Practice (use the table above; predict first, then run)
+
+1. List the names of everyone in Hyderabad.
+2. List name and salary of everyone who earns 50000 or more, highest first.
+3. How many people work in IT?
+4. What is the average salary in Sales?
+5. List the names that contain the letter `n`.
+6. For each department, show the highest salary.
+7. Which cities have 3 or more employees?
+8. List IT employees who earn more than 50000, sorted by name.
+9. Show the name and salary of the highest-paid person.
+10. How many employees have no salary recorded?
+
+**Then make it yours:** create a second table in your own words (for example `orders` with a customer, an item, a price and a city) and write 5 queries of your own.
+
+Answers are saved privately and will be explained after you attempt them.
