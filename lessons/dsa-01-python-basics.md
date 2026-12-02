@@ -174,3 +174,43 @@ Checked: `2024` -> Leap year; `2100` -> Not a leap year; `2000` -> Leap year; `2
 | `SyntaxError` | Broken grammar (missing colon, quote, bracket) | `if x == 1` without `:` |
 
 **How to read an error:** look at the **last line**. It names the error type and tells you why.
+
+## 10. Question types that repeat in campus tests
+
+> Honest note: companies change papers every year, and I can't see their current question banks. These are the patterns that appear again and again in the pseudocode and programming sections of TCS NQT, Infosys, Wipro, Accenture and Cognizant style tests.
+
+1. **Output prediction (MCQ):** operator precedence, `/` vs `//`, string operations, type conversion, truthiness, floating-point. This is the **most repeated** type.
+2. **Basic logic programs:** swap, even/odd, largest of three, leap year, simple interest, grade calculator.
+3. **Next lessons (loops):** factorial, prime, palindrome, Fibonacci, sum of digits, patterns.
+
+## 11. Expected practice
+
+### A. Predict the output (paper first, then check in Python)
+
+1. `print(10/3)`
+2. `print(-7//2)`
+3. `print(-7 % 3)`
+4. `print(2**3**2)`
+5. `print("5"+"5")` and `print("5"*3)`
+6. `print(0.1+0.2)`
+7. `print(round(2.5), round(3.5))`
+8. `print(True + True)`
+9. `print(3 == 3.0)`
+10. `print(1 < 2 and 3 > 4 or 5 > 1)`
+11. `print(int(-3.9))`
+12. `print("Python"[1:4])`
+
+### B. Write these programs (run them with `python3`)
+
+1. Swap two numbers: first with a third variable, then the Python way.
+2. Read a number and print whether it is even or odd.
+3. Read three numbers and print the largest *(you have a model above; write it from memory)*.
+4. Read a number and print whether it is positive, negative or zero.
+5. Simple interest: read principal P, rate R, time T, print `P * R * T / 100`.
+6. Convert Celsius to Fahrenheit: `F = C * 9 / 5 + 32`.
+7. Read marks and print the grade (write the version with `>= 90`, `>= 75`, `>= 50`, from memory).
+8. Read a letter and print whether it is a vowel or a consonant.
+9. A calculator: read two numbers and an operator (`+ - * /`), print the result, and handle division by zero.
+10. Read marks of 5 subjects, print the total and the percentage.
+
+I'll check your answers, explain mistakes, and add the solutions here.
