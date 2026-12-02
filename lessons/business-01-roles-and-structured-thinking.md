@@ -26,3 +26,72 @@ Candidate-reported accounts (which change by year and city) describe this patter
 4. **For product roles:** product sense, an analytics or metrics round, guesstimates, and behavioural questions.
 
 > Honest note: these are patterns, not any company's official process. Check the company's careers page for the current round structure.
+
+## 3. Structured thinking: the one skill behind all of it
+
+Interviewers do not need you to be right at once. They need to see **how you think**. A structure makes your thinking visible.
+
+**The 4-step method for any open question**
+1. **Clarify:** repeat the question and ask 1 or 2 short questions (who, where, what time period, what goal?).
+2. **Structure:** split the problem into parts (see MECE below). Say the parts aloud before you dive in.
+3. **Analyse:** go through the most important parts with numbers or reasons.
+4. **Conclude:** give your answer first, then the 2 or 3 reasons, then a next step.
+
+### MECE: Mutually Exclusive, Collectively Exhaustive
+- **Mutually exclusive:** the parts do not overlap.
+- **Collectively exhaustive:** together, the parts cover everything.
+
+Example: "Why did a shop's profit fall?" Profit = Revenue - Cost, so the first split is **revenue** or **cost**. That split is MECE, because every reason falls in exactly one of them.
+- Revenue = number of customers x average spend. So: fewer customers? Lower spend per customer?
+- Cost = fixed cost + variable cost. So: did rent or salaries rise? Did material costs rise?
+
+Draw it as a tree (an **issue tree**), with the question at the top and the parts below it:
+
+```
+Profit fell
+ |-- Revenue fell
+ |    |-- Fewer customers
+ |    |-- Lower spend per customer
+ |-- Costs rose
+      |-- Fixed costs up
+      |-- Variable costs up
+```
+
+**A MECE test:** ask "Can one item sit in two boxes?" (then it is not mutually exclusive) and "Is there anything missing?" (then it is not exhaustive).
+
+**Common structures you can reuse**
+| Situation | Structure |
+|---|---|
+| Profit problem | Revenue (price x volume) and costs (fixed, variable) |
+| Should we do X? | Market, customers, competition, our ability, risks, cost versus benefit |
+| A metric dropped | Check data first, then split by time, region, user type, product, channel; then internal and external causes |
+| Choosing between options | Criteria first (cost, speed, risk, impact), then score each option |
+
+## 4. Guesstimates (estimation questions)
+
+A guesstimate asks you to estimate a number you cannot look up, for example "How many cups of tea are sold in a city per day?" The interviewer wants your **method**, not the exact number.
+
+**Four common types** (per candidate-reported prep guides): population-based, usage-based, revenue-based, and event-based.
+
+**The method**
+1. **Clarify** the exact thing and area.
+2. **Split** the population into groups (age, income, location).
+3. **Assume** numbers for each part. Say them aloud and keep them round (10, 20, 25, 50).
+4. **Calculate** step by step.
+5. **Sanity-check** the answer against common sense, and say so.
+
+**Worked example (the numbers are illustrative assumptions, not real data):**
+*How many samosas are sold in a day in a city of 1 million people?*
+
+| Step | Assumption | Result |
+|---|---|---|
+| Population | 1,000,000 | 1,000,000 |
+| People who buy snacks outside on a given day | 30% | 300,000 |
+| Of those, the ones who buy samosas | 25% | 75,000 |
+| Samosas per buyer | 2 | **150,000** |
+
+Sanity check: that is 0.15 samosas per person per day for the whole city. It sounds plausible for a snack that many people eat only now and then.
+
+A stronger answer also splits by **time of day** or by **type of seller** (street stalls, shops, restaurants) to show structure.
+
+**Common mistakes:** jumping into numbers without a structure, using odd numbers like 37%, forgetting to say assumptions aloud, and no sanity check.
