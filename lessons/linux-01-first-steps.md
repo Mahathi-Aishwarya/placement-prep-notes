@@ -240,3 +240,18 @@ Verified in your Ubuntu: `true && echo A` prints `A`. `false && echo B` prints n
 14. **What does `cd` do with no arguments?** It goes to your home directory.
 15. **Why is Linux preferred for servers?**
     Stable, secure, free, lightweight, easy to automate from the command line, and the standard for cloud and containers.
+
+## 15. Expected hands-on practice (type these in your Ubuntu)
+
+1. Create `company/{hr,tech,sales}` with **one** command and list it.
+2. Inside `tech`, create `team1.txt` containing "DevOps team", then add the line "Cloud team" without erasing the first one. Show the file.
+3. Copy `team1.txt` into `hr` as `copy.txt`, then rename `copy.txt` to `staff.txt`.
+4. Show the hidden files in your home directory. Name two that you see.
+5. Print your user name, hostname and kernel name in **one line** using `;`.
+6. Delete the empty `sales` folder safely.
+7. Use `&&` to create a folder `backup` and, only if that succeeded, create `a.txt` inside it.
+8. Without using `cd`, list `/etc` in long format.
+9. From any folder, go home, and then jump back to the previous folder, with one command each.
+10. What does the command `cd` do when you type nothing after it? Prove it.
+
+**Answers and solutions:** I'll explain after you try them, and add them here.
