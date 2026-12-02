@@ -88,3 +88,64 @@ SELECT name, salary FROM employees WHERE dept = 'HR' OR dept = 'Sales';
 Result: Meena 40000, Karan 50000, Sunil 35000, Divya None.
 
 **Careful:** `AND` is evaluated before `OR`. When you mix them, use brackets: `WHERE (a OR b) AND c`.
+
+## 5. ORDER BY and LIMIT
+
+```sql
+SELECT name, salary FROM employees ORDER BY salary DESC;
+```
+Result: Nisha 75000, Asha 60000, Arjun 52000, Karan 50000, Ravi 45000, Meena 40000, Sunil 35000, **Divya None** (last).
+
+- `ASC` (smallest first) is the default, `DESC` is largest first.
+- Sort by two columns: `ORDER BY dept ASC, salary DESC` sorts by department, then by salary highest first within each department.
+- **NULLs:** in SQLite they come first when you sort ascending and last when you sort descending. Other databases (for example PostgreSQL) may place them differently, so do not depend on it.
+
+```sql
+SELECT name, salary FROM employees ORDER BY salary DESC LIMIT 3;
+```
+Result: Nisha 75000, Asha 60000, Arjun 52000. This is the "top 3" pattern. (SQL Server writes it as `SELECT TOP 3 ...`, and Oracle uses `FETCH FIRST 3 ROWS ONLY`.)
+
+## 6. DISTINCT: remove duplicates
+
+```sql
+SELECT DISTINCT dept FROM employees;
+```
+Result: IT, HR, Sales (each once). The order of the rows is not guaranteed unless you use `ORDER BY`.
+
+## 7. Pattern and set tests
+
+**LIKE** (patterns): `%` matches any number of characters, `_` matches exactly one.
+```sql
+SELECT name FROM employees WHERE name LIKE 'A%';     -- Asha, Arjun
+SELECT name FROM employees WHERE name LIKE '%a';     -- Asha, Meena, Nisha, Divya
+SELECT name FROM employees WHERE name LIKE '_a%';    -- Ravi, Karan (second letter is a)
+```
+Whether `LIKE` ignores upper/lower case depends on the database (SQLite and MySQL usually ignore it, PostgreSQL does not).
+
+**IN** (a list of values):
+```sql
+SELECT name, city FROM employees WHERE city IN ('Pune', 'Mumbai');
+```
+Result: Ravi, Karan, Sunil, Divya, Arjun. It is a short way to write several `OR` tests.
+
+**BETWEEN** (a range, **both ends included**):
+```sql
+SELECT name, salary FROM employees WHERE salary BETWEEN 40000 AND 52000;
+```
+Result: Ravi 45000, Meena 40000, Karan 50000, Arjun 52000.
+
+## 8. NULL: the classic trap
+
+```sql
+SELECT name FROM employees WHERE salary IS NULL;      -- Divya
+SELECT name FROM employees WHERE salary = NULL;       -- no rows at all
+SELECT name FROM employees WHERE salary IS NOT NULL;  -- the other 7 people
+```
+Anything compared with NULL using `=` gives "unknown", never true. **Always use `IS NULL` or `IS NOT NULL`.**
+
+## 9. Aliases and calculations
+
+```sql
+SELECT name, salary * 12 AS yearly_salary FROM employees WHERE dept = 'IT';
+```
+Result: Asha 720000, Ravi 540000, Nisha 900000, Arjun 624000. `AS` gives the result column a readable name.
