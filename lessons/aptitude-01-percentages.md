@@ -111,3 +111,25 @@ Value after n years of r% growth = P x (1 + r/100)^n.
 A candidate gets 45% of the votes in a two-candidate election and loses by 400 votes. Total votes?
 - The winner has 55%, so the difference is 55% - 45% = 10% of the total.
 - 10% of total = 400, so total = **4,000**.
+
+## 13. Mental-maths tricks
+
+- 10%: move the decimal point one place left. 1%: two places.
+- 5% = half of 10%. 15% = 10% + 5%. 20% = double 10%. 25% = a quarter.
+- **x% of y = y% of x.** Example: 8% of 50 equals 50% of 8, which is 4. Always use the easier one.
+- To add 10%: multiply by 1.1 (e.g., 240 + 24). To subtract 10%: multiply by 0.9.
+
+## 14. Common mistakes
+
+1. Dividing by the new value instead of the original.
+2. Thinking +x% followed by -x% returns to the start.
+3. Applying the second percentage to the original instead of the changed value.
+4. Mixing up "percent" and "percentage points".
+5. Forgetting "of the remaining" and using the original total.
+
+## 15. Four-step method for any percentage question
+
+1. **Find the base** (percent of what?).
+2. **Choose a convenient number** for the base (100 or the LCM).
+3. **Use factors** (1.2, 0.8...) instead of long arithmetic.
+4. **Sanity check:** is the answer sensible (bigger or smaller than the starting value, as expected)?
