@@ -102,3 +102,20 @@ Pick a real, non-critical weakness and show you are fixing it. Structure: "I use
 Example: "I used to spend too long perfecting small details and sometimes missed deadlines. I noticed it during a group project. Now I set a time limit for each task and review at the end, and I deliver on time."
 
 Avoid fake weaknesses ("I work too hard") and weaknesses that disqualify you for the role.
+
+## 7. Practice (30 minutes)
+
+1. Fill in the template above and read it aloud 3 times. After each take, count the fillers.
+2. Write 4 to 5 sentences each for questions **2, 3 and 11**.
+3. Read one editorial and write 5 new words, each with your own sentence.
+
+## 8. Expected practice questions (answer aloud, then write)
+
+1. Tell me about yourself.
+2. What is your biggest strength? Give one example.
+3. What is your biggest weakness? What are you doing about it?
+4. Why do you want to be a system engineer or cloud engineer?
+5. Tell me about your role in your best project.
+6. Describe a challenge in one of your projects and how you solved it (use STAR).
+7. Where do you see yourself in five years?
+8. Are you comfortable with night shifts and relocation?
