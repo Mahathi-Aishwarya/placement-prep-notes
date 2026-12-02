@@ -63,3 +63,78 @@ ls       -l         /etc
 ```
 
 Options change behaviour (`-l` = long listing). Arguments say what to act on. Linux is **case-sensitive**: `Notes.txt` and `notes.txt` are different files.
+
+## 6. Core commands
+
+| Command | What it does | Examples |
+|---|---|---|
+| `pwd` | Print working directory: where am I? | `pwd` |
+| `ls` | List files. `-l` long, `-a` include hidden (names starting with `.`), `-h` human sizes | `ls -la` |
+| `cd` | Change directory | `cd /etc`, `cd ..`, `cd ~`, `cd -` |
+| `mkdir` | Make a directory. `-p` creates parents too | `mkdir -p a/b/c` |
+| `touch` | Create an empty file (or update its timestamp) | `touch notes.txt` |
+| `cat` | Print a file's contents | `cat notes.txt` |
+| `echo` | Print text. With `>` write to a file (overwrites), with `>>` append | `echo "hi" > a.txt` |
+| `cp` | Copy. `-r` for folders | `cp a.txt b.txt` |
+| `mv` | Move **or rename** | `mv old.txt new.txt` |
+| `rm` | Remove files. `-r` folders, `-f` force | `rm a.txt` |
+| `rmdir` | Remove an **empty** folder | `rmdir week1` |
+| `man` | Manual page for a command (press `q` to quit) | `man ls` |
+| `clear` | Clear the screen (or press Ctrl+L) | |
+
+**Danger:** `rm` has **no recycle bin**. A deleted file is gone. Never run `rm -rf` on a path you have not double-checked.
+
+**Keyboard help:** Tab completes names; Up arrow recalls earlier commands; Ctrl+C stops a running command; Ctrl+A / Ctrl+E jump to line start / end.
+
+## 7. Reading `ls -l`
+
+```
+-rw-r--r-- 1 student student 33 Nov 24 10:15 notes.txt
+```
+
+| Part | Meaning |
+|---|---|
+| `-` | Type: `-` file, `d` directory, `l` link |
+| `rw-` | Owner permissions: read, write, no execute |
+| `r--` | Group permissions |
+| `r--` | Others' permissions |
+| `1` | Number of hard links |
+| `student` (first) | Owner |
+| `student` (second) | Group |
+| `33` | Size in bytes |
+| `Nov 24 10:15` | Last modified |
+| `notes.txt` | Name |
+
+Permissions are numbers too: r = 4, w = 2, x = 1. So `rw-` = 6, `r--` = 4, making `644`. We'll go deep on this in the next Linux lesson.
+
+## 8. Wildcards
+
+- `*` matches any characters: `ls *.txt`
+- `?` matches exactly one character: `ls file?.txt`
+
+## 9. Guided session (type each line; read the output)
+
+```
+cd ~
+pwd
+mkdir -p devops-lab/week1
+cd devops-lab/week1
+touch notes.txt todo.txt
+echo "Day 1 of Linux" > notes.txt
+echo "Learn permissions" >> notes.txt
+cat notes.txt
+ls -l
+cp notes.txt backup.txt
+mv todo.txt tasks.txt
+ls
+rm backup.txt
+cd ..
+pwd
+```
+
+**Expected results:**
+- `pwd` prints `/home/<yourname>`.
+- `cat notes.txt` prints two lines: `Day 1 of Linux` and `Learn permissions`.
+- `ls -l` shows `notes.txt` with size **33** bytes and `todo.txt` with size **0**.
+- After `cp` and `mv`, `ls` prints `backup.txt  notes.txt  tasks.txt`.
+- The last `pwd` prints `/home/<yourname>/devops-lab`.
