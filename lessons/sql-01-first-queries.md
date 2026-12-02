@@ -149,3 +149,65 @@ Anything compared with NULL using `=` gives "unknown", never true. **Always use 
 SELECT name, salary * 12 AS yearly_salary FROM employees WHERE dept = 'IT';
 ```
 Result: Asha 720000, Ravi 540000, Nisha 900000, Arjun 624000. `AS` gives the result column a readable name.
+
+## 10. Aggregate functions: one answer from many rows
+
+```sql
+SELECT COUNT(*) FROM employees;        -- 8  (counts rows)
+SELECT COUNT(salary) FROM employees;   -- 7  (counts non-NULL values only)
+SELECT SUM(salary), AVG(salary), MIN(salary), MAX(salary) FROM employees;
+```
+Result of the last one: 357000, 51000.0, 35000, 75000.
+
+- `COUNT(*)` counts all rows. `COUNT(column)` skips NULLs.
+- `AVG` ignores NULLs: 357000 divided by **7**, not 8, which is 51000.
+
+## 11. GROUP BY: one answer per group
+
+```sql
+SELECT dept, COUNT(*) AS people FROM employees GROUP BY dept;
+```
+Result: HR 2, IT 4, Sales 2.
+
+```sql
+SELECT dept, AVG(salary) AS avg_salary FROM employees GROUP BY dept;
+```
+Result: HR 40000.0, IT 58000.0, Sales 42500.0. (HR's average ignores Divya's NULL.)
+
+**Rule:** every column in `SELECT` must either be in `GROUP BY` or inside an aggregate function. SQLite lets you break this rule, but most databases give an error, so follow the rule.
+
+### WHERE versus HAVING (a very common question)
+
+| | `WHERE` | `HAVING` |
+|---|---|---|
+| Filters | individual **rows**, before grouping | whole **groups**, after grouping |
+| Can use aggregates? | No | Yes |
+
+```sql
+SELECT dept, COUNT(*) AS people FROM employees WHERE city = 'Pune' GROUP BY dept;
+```
+Result: IT 2, Sales 1. It keeps only the Pune rows, then groups them.
+
+```sql
+SELECT dept, COUNT(*) AS people FROM employees GROUP BY dept HAVING COUNT(*) > 2;
+```
+Result: IT 4. It groups first, then keeps only the groups bigger than 2.
+
+```sql
+SELECT city, COUNT(*) AS people, MAX(salary) AS top_salary
+FROM employees GROUP BY city ORDER BY people DESC, city ASC;
+```
+Result: Hyderabad 3 75000, Pune 3 52000, Mumbai 2 50000.
+
+```sql
+SELECT dept, SUM(salary) AS total FROM employees GROUP BY dept HAVING SUM(salary) > 100000;
+```
+Result: IT 232000.
+
+## 12. The order you write versus the order the database thinks
+
+**You write:** `SELECT` ... `FROM` ... `WHERE` ... `GROUP BY` ... `HAVING` ... `ORDER BY` ... `LIMIT`
+
+**The database works in this order:** `FROM` (find the table) -> `WHERE` (filter rows) -> `GROUP BY` (make groups) -> `HAVING` (filter groups) -> `SELECT` (pick columns) -> `ORDER BY` (sort) -> `LIMIT` (cut).
+
+This explains why `WHERE` cannot use an aggregate and why `HAVING` can.
