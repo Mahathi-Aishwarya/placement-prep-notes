@@ -121,3 +121,35 @@ Check the current exam name and code on the official AWS certification page befo
 - *DevOps Exercises* (bregman-arie, on GitHub): thousands of interview questions with answers, grouped by topic. Use from week 9.
 - YouTube: freeCodeCamp (full courses) and TechWorld with Nana (Docker, Kubernetes, CI/CD explained clearly).
 - Reading for interview talk: *The Phoenix Project* (a novel about DevOps) and *The DevOps Handbook*.
+
+## 10. SQL, Excel and dashboards (seen in search, 2 Dec 2026)
+
+| | Resource | Notes |
+|---|---|---|
+| **SQL, start here** | [SQLBolt](https://sqlbolt.com) | Browser lessons with exercises, from SELECT to subqueries. Suggested as the best start for complete beginners. |
+| | W3Schools SQL, SQL-Practice.com | More exercises with instant feedback. SQL-Practice.com has a dated design and some ads. |
+| **SQL, next** | [Kaggle Learn: Intro to SQL](https://www.kaggle.com/learn) | Real datasets, with a certificate at the end. |
+| | [Mode SQL tutorial](https://mode.com/sql-tutorial) | Aimed at intermediate learners, includes window functions. |
+| | SQLZoo | Many exercises, but the difficulty rises quickly. Not a first site. |
+| **SQL, interview practice (later)** | LeetCode, HackerRank, DataLemur | Better once you know joins and subqueries. |
+| **Excel** | [Chandoo.org free data analyst course](https://chandoo.org/dac) | Covers SQL basics, Excel functions, pivot tables, Power Pivot with DAX and charts, and ends with an Excel portfolio project. |
+| | Microsoft's free Excel learning materials | Formulas, PivotTables, lookups, cleaning, basic dashboards. |
+| **Structured path** | [Dataquest: Business Analyst with Power BI](https://www.dataquest.io/path/business-analyst) | 15 courses and 10 projects, self-paced. I could not confirm which parts are free. |
+
+Order suggested by one fresher-focused post: Excel, then SQL, then Power BI. Sources disagree on the order, so do not worry about it. They agree on this: **build 3 to 5 real projects and explain the problem, the analysis, the insight and the recommendation.** Employers value projects more than certificates.
+
+## 11. Product management (seen in search, 2 Dec 2026)
+
+- **Interview shape** (per prep guides): a recruiter screen, one or two product-sense rounds, an analytics or execution round, and a behavioural round. Guesstimates carry extra weight for freshers and associate roles in India. They fall into four types: population-based, usage-based, revenue-based and event-based.
+- **How long to prepare** (per several guides): about 6 to 8 weeks at 1 to 2 hours a day, with 5 to 8 mock sessions and 2 or 3 product teardowns you can discuss in depth.
+- **Free reading:** [SVPG](https://www.svpg.com) (product thinking), [GitLab's product handbook](https://handbook.gitlab.com/handbook/product/) (how a real company documents its product work), and [The Product Folks' free beginner list](https://www.theproductfolks.com/product-management-blog/the-ultimate-list-of-free-product-management-resources-for-beginners), which includes a piece on guesstimates.
+- **Names mentioned in a newsletter, links not verified:** "Guesstimates in Indian Context" (PDF) and "Case Interview Cracked".
+- **A caution on "free":** one 2026 roundup (UXCam) reports that Coursera now lets you preview only the start of a course for free (since Aug 2025), and that Product School ended its free micro-certifications in spring 2026. Verify before you plan around either.
+- Many results were paid mentor profiles and vendor blogs. Treat them as advertising, not evidence.
+
+## 12. Consulting and company hiring processes (reported, varies by year)
+
+- **Accenture** (blogs and candidate accounts): aptitude test, group discussion, then a technical and HR interview. Off-campus registration was described as going through an assessment platform (AON Cocubes, per one source).
+- **Deloitte** (blogs and candidate accounts): resume shortlisting, an online assessment of about 90 minutes (quant, reasoning, verbal; sometimes technical or coding), then technical and HR interviews. Some reports mention a group discussion. The process is reported to take about 3 to 6 weeks. The Analyst role is typically in the US-India (USI) offices, which hire separately from Deloitte India.
+- **EY, KPMG, PwC:** I did not find reliable current details. Check each firm's careers page.
+- **Case practice:** consulting firms publish practice cases and test examples on their own websites (known, not re-checked). Use the business lesson for the method.
