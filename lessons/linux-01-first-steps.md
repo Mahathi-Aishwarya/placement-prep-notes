@@ -138,3 +138,32 @@ pwd
 - `ls -l` shows `notes.txt` with size **33** bytes and `todo.txt` with size **0**.
 - After `cp` and `mv`, `ls` prints `backup.txt  notes.txt  tasks.txt`.
 - The last `pwd` prints `/home/<yourname>/devops-lab`.
+
+## 10. Check your understanding (answer in your own words)
+
+1. What is the difference between `cd ..` and `cd ~`?
+2. You are in `/home/you/devops-lab`. Give the absolute path and the relative path of `week1/notes.txt`.
+3. `a.txt` already contains text. What does `echo "hi" > a.txt` do? What would `>>` do instead?
+4. Create the folders `projects/web/css` with **one** command.
+5. Why is `rm` more dangerous in Linux than deleting a file in Windows?
+
+## 11. Common errors
+
+- `No such file or directory`: wrong path or spelling (remember case).
+- `Permission denied`: you are not allowed. Do not just add `sudo`; understand why first.
+- `command not found`: typo, or the program is not installed.
+- Names with spaces need quotes: `mkdir "my folder"`.
+
+## 12. Interview questions from this lesson (with answers)
+
+**What is the difference between the kernel and the shell?**
+The kernel is the core of the OS that controls hardware and processes. The shell is a program that takes your typed commands and passes them to the kernel.
+
+**What is a Linux distribution?**
+A complete operating system built on the Linux kernel, bundled with tools and a package manager. Ubuntu, Debian, RHEL and Amazon Linux are distributions.
+
+**What do `/etc` and `/var/log` contain?**
+`/etc` holds configuration files. `/var/log` holds log files, the first place to look when something breaks.
+
+**What is the difference between an absolute and a relative path?**
+An absolute path starts at `/` and works from anywhere. A relative path starts from the current directory.
