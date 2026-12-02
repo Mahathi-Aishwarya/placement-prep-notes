@@ -1,6 +1,6 @@
 # Placement Preparation (12-week sprint)
 
-Day-wise notes for campus and off-campus placement preparation, aimed at flexible roles: system engineer and cloud support, technology consulting, business analyst and product roles (anything except pure software development).
+Day-wise notes for campus and off-campus placement preparation, aimed at flexible roles: system engineer and cloud support, technology consulting, business analyst and product roles
 
 **Sprint:** 2026-12-02 to about 2027-02-23 (12 weeks).
 **Four tracks, every day:** English, Aptitude, DSA (Python), and DevOps with real projects (Linux first).
