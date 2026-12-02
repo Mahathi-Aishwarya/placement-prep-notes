@@ -56,3 +56,58 @@ The base is always the **old (original)** value.
 - Price falls 100 -> 80: change = 20/100 = **-20%**.
 
 Same two numbers, different percentage, because the base changed.
+
+## 6. Multiplying factors (the fastest method)
+
+- Increase by x%: multiply by (1 + x/100). So +20% means x 1.2.
+- Decrease by x%: multiply by (1 - x/100). So -20% means x 0.8.
+
+**Successive changes:** multiply the factors.
+- +10% then -10%: 1.1 x 0.9 = 0.99, so a **1% decrease**, not zero.
+- +30% then -20%: 1.3 x 0.8 = 1.04, so **+4%**.
+- Three changes: +10%, +20%, -10%: 1.1 x 1.2 x 0.9 = 1.188, so **+18.8%**.
+
+**Shortcut formula for two changes (a% then b%):** net = a + b + (a x b)/100.
+- +30 and -20: 30 - 20 + (30 x -20)/100 = 10 - 6 = **+4%** (matches).
+- +20 and +20: 20 + 20 + 4 = **+44%**.
+
+**Successive discounts** work the same way. Discounts of 20% and 10%: 0.8 x 0.9 = 0.72, so the net discount is **28%** (not 30%).
+
+## 7. Reverse percentages (finding the original)
+
+If a value after a change is known, divide by the factor.
+- After a 20% discount, the price is Rs. 960. Original = 960 / 0.8 = **Rs. 1200**.
+- After a 25% increase, a number is 150. Original = 150 / 1.25 = **120**.
+
+## 8. The "more than / less than" shortcut (asked very often)
+
+> If A is x% **more** than B, then B is less than A by **x / (100 + x) x 100 %**.
+> If A is x% **less** than B, then B is more than A by **x / (100 - x) x 100 %**.
+
+- A is 40% more than B -> B is less than A by 40/140 = **28.57%**.
+- A is 20% less than B -> B is more than A by 20/80 = **25%**.
+
+Easy way to remember: pick B = 100. Then A = 140 (or 80). Compare in the other direction using the new base.
+
+## 9. Percentage of a percentage; spending problems
+
+- 20% of 30% of 500 = 0.2 x 0.3 x 500 = **30**.
+- Income Rs. 20,000. Rent 25%. Of the **remaining**, food 40%. Savings left?
+  - Rent = 5,000, remaining 15,000.
+  - Food = 40% of 15,000 = 6,000, remaining **9,000**, which is 45% of income.
+
+## 10. Percentage points vs percent
+
+Rising from 20% to 25% is **5 percentage points** but a **25% relative increase** (5/20). Exams like to test this wording.
+
+## 11. Population and growth
+
+Value after n years of r% growth = P x (1 + r/100)^n.
+- 8,000 growing 25% a year for 2 years: 8000 x 1.25 x 1.25 = **12,500**.
+(The same idea is used in compound interest, our next topics.)
+
+## 12. A typical exam question: elections
+
+A candidate gets 45% of the votes in a two-candidate election and loses by 400 votes. Total votes?
+- The winner has 55%, so the difference is 55% - 45% = 10% of the total.
+- 10% of total = 400, so total = **4,000**.
