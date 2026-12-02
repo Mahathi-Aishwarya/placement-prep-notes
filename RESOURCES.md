@@ -3,19 +3,26 @@
 **Optional.** I teach every topic fully in chat and in the [lessons](lessons/) folder, so you do not need anything below. Use this list only if you want a second explanation or extra practice.
 
 **If you do use it:** pick **one main resource per topic** and finish it. Hopping between ten courses is the most common reason people stay stuck. Resources are in two levels: **Start here** (foundation and working level) and **Go deeper** (interview edge).
-> I wrote this list from what I know about each resource, and I haven't opened every link today. Websites change. If a link is dead or a course is outdated, tell me and I'll find a replacement. Most things here are free. Paid items are marked **(paid)** and are optional.
+
+> Sections 1 to 9 were written from my own knowledge, so a link may be dead or a course outdated. Sections 10 to 15 were researched on 2 Dec 2026 with web searches. Many of the pages found were blogs and course vendors, so I say where a claim is weak. Check prices and availability on the official site before you commit time or money. Most things here are free. Paid items are marked **(paid)** and are optional.
 
 ---
 
-## This week's reading and practice (Week 1: 24 Nov)
+## Start here: one main resource per track
 
-| Track | What to do |
-|---|---|
-| **Aptitude (60 min/day)** | Percentages, profit and loss, ratio, averages. Per day: 15 min concept and formulas, 30 min questions, 15 min error notebook |
-| **Linux (75 min/day)** | Linux Journey: Grasshopper + Novice sections. OverTheWire Bandit levels 0 to 8 (inside your Ubuntu) |
-| **Git** | Learn Git Branching (first two sections); Pro Git chapters 1 and 2 |
-| **English (30 min/day)** | One Hindu editorial a day; polish your introduction; record yourself |
-| **DSA** | Starts after you confirm your language. Python for Everybody chapters 1 to 3 |
+Status marks: **Seen** = the resource appeared in a web search on 2 Dec 2026 (still open the site before you rely on it). **Known** = from my own knowledge, not re-checked today.
+
+| Track | Start with | Status |
+|---|---|---|
+| Aptitude | The aptitude lessons here, plus IndiaBix for volume | Known |
+| English | The English lessons, BBC 6 Minute English, one editorial a day | Known |
+| DSA (Python) | The Python lessons, then HackerRank Python and LeetCode Easy | Known |
+| Linux | The Linux lessons, then OverTheWire Bandit | Known |
+| SQL | SQLBolt first, then Kaggle Learn (Intro to SQL); Mode later | Seen |
+| Excel and dashboards | Chandoo.org free data analyst course | Seen |
+| Product | The Product Folks beginner list; SVPG articles; GitLab product handbook | Seen |
+| Consulting and case | The business lesson, then practice cases from firm websites | Partly seen (section 12) |
+| AI | Anthropic Academy (AI Fluency), Google Intro to Generative AI, later LLM Zoomcamp | Seen |
 
 ---
 
