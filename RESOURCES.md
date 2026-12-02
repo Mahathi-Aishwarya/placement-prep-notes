@@ -153,3 +153,34 @@ Order suggested by one fresher-focused post: Excel, then SQL, then Power BI. Sou
 - **Deloitte** (blogs and candidate accounts): resume shortlisting, an online assessment of about 90 minutes (quant, reasoning, verbal; sometimes technical or coding), then technical and HR interviews. Some reports mention a group discussion. The process is reported to take about 3 to 6 weeks. The Analyst role is typically in the US-India (USI) offices, which hire separately from Deloitte India.
 - **EY, KPMG, PwC:** I did not find reliable current details. Check each firm's careers page.
 - **Case practice:** consulting firms publish practice cases and test examples on their own websites (known, not re-checked). Use the business lesson for the method.
+
+## 13. AI learning (seen in search, 2 Dec 2026)
+
+| Resource | Cost and level | Notes |
+|---|---|---|
+| [Anthropic Academy](https://anthropic.skilljar.com/) | Free, email sign-up | "Claude 101" and "AI Fluency" are the usual starting points. Articles disagree on the number of courses (10 to 15), so read the catalogue. |
+| Google: Introduction to Generative AI | Free, about 45 minutes, badge | A short concept course. |
+| DeepLearning.AI: Generative AI for Everyone | Free to start, non-technical | One list called it beginner, another intermediate. Check the current page. |
+| [LLM Zoomcamp](https://github.com/DataTalksClub/llm-zoomcamp) (DataTalksClub) | Free, about 10 weeks, needs Python and the command line | No earlier AI or ML experience needed. A good second step once Python basics are done. |
+| MLOps Zoomcamp (DataTalksClub) | Free, **not** beginner-friendly | Expects Python, Docker, the command line and some ML. Later. |
+| [NextWork: AI DevOps API project](https://www.nextwork.org/projects/ai-devops-api) | Guided project | Described as a beginner RAG API with FastAPI, then Docker, Kubernetes and GitHub Actions. Useful as a guide for Project 4. |
+
+## 14. Certificates and exam fees (check the official page before you book)
+
+| Exam | What I found | Caution |
+|---|---|---|
+| [AWS Certified Cloud Practitioner](https://aws.amazon.com/certification/certified-cloud-practitioner/) | The AWS certification FAQ listed the fee as 100 USD | An older source said 150 USD, which looks outdated. Check the current exam version. |
+| [AWS Certified AI Practitioner (AIF-C01)](https://aws.amazon.com/certification/certified-ai-practitioner/) | About 100 USD (third-party guides); 65 questions in 90 minutes; conceptual; no formal prerequisites | I could not confirm the fee on AWS's own fee page. A 50 percent promotion ended on 30 Sep 2026. |
+| Microsoft AI-900 (Azure AI Fundamentals) | Microsoft's page said the exam retires on 30 Jun 2026 and is replaced by AI-901 | Check the [exam page](https://learn.microsoft.com/certifications/exams/ai-900) and set your country to see the price. Third-party prices for India differ widely. |
+| Microsoft AZ-900 (Azure Fundamentals) | One article gave 127 USD; most Microsoft fundamentals exams are quoted near 99 USD | The sources conflict. Check the official page. |
+
+A certificate is optional. It helps most when it is cheap, relevant to your role, and backed by a project.
+
+## 15. Reality check on hiring in 2026 (reports found 2 Dec 2026)
+
+- Reports in 2026 describe selective hiring at large IT firms: smaller fresher intakes, and offers or joining dates delayed. See [Business Today, March 2026](https://www.businesstoday.in/technology/story/indian-its-fresher-hiring-slump-signals-structural-shift-not-just-slowdown-521374-2026-03-21) and [June 2026](https://www.businesstoday.in/technology/story/it-hiring-falls-to-28-month-low-but-demand-for-ai-talent-remains-strong-535469-2026-06-08).
+- The same reports say demand for AI, data and cloud skills is stronger. Another piece describes fresher hiring as [no longer just an IT story](https://www.businesstoday.in/amp/jobs/story/ai-gccs-and-a-changing-job-market-indias-fresher-hiring-is-no-longer-just-an-it-story-whos-driving-the-shift-547654-2026-08-06), with AI, global capability centres and other sectors driving it.
+- A TeamLease report summarised by [Careers360](https://news.careers360.com/ai-data-digital-skills-fresher-hiring-degree-screening-proof-of-work-adaptability-teamlease-edtech-report-india/amp) says employers look beyond degrees, at proof of work and adaptability.
+- A practitioner article, [how to land your first cloud or DevOps role](https://www.freecodecamp.org/news/how-to-land-your-first-cloud-or-devops-role-what-hiring-managers-actually-look-for/), argues for 2 or 3 projects that together show range.
+
+**What to do with this:** apply to campus drives, off-campus roles, startups and global capability centres at the same time; keep several role paths open; and build projects you can show.
