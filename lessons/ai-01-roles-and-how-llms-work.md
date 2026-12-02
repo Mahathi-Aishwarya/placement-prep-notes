@@ -103,3 +103,53 @@ Why teams use it: answers can cite your own documents, it stays up to date witho
 5. Track the score over time.
 
 This habit, **measure before and after a change**, is what separates a demo from a product.
+
+## 6. Interview questions that repeat on AI (with model answers)
+
+> Honest note: patterns reported by candidates and prep guides, not any company's list.
+
+**1. What is generative AI?**
+"Generative AI is a type of AI that creates new content, such as text, images, code or audio, by learning patterns from large amounts of data."
+
+**2. What is an LLM, and how does it work?**
+"An LLM is a large neural network trained on a huge amount of text. It breaks text into tokens and predicts the most likely next token, over and over, to produce an answer."
+
+**3. What is the difference between AI, ML and deep learning?**
+"AI is the broad goal. Machine learning is a way to reach it by learning from data. Deep learning is a kind of ML that uses many-layered neural networks."
+
+**4. What is hallucination, and how do you reduce it?**
+"It is when a model gives a confident but wrong or invented answer. I reduce it by giving the model trusted source text (RAG), asking it to say when it does not know, asking for citations, and having a person review important answers."
+
+**5. What is RAG, and why use it?**
+"RAG finds relevant passages from your own documents and puts them into the prompt, so the model answers from that material. It keeps answers current and grounded without retraining."
+
+**6. What is prompt engineering?**
+"It is writing clear instructions with a role, task, context, format and examples so the model gives useful, consistent output."
+
+**7. How would you use AI in a business process?**
+"I would pick a repetitive, text-heavy step, such as summarising support tickets. I would define a success measure, build a small test set, try prompting first, keep a person reviewing the output, and compare time saved and error rate against the old way."
+
+**8. What are the risks of using AI at work?**
+"Wrong answers, privacy leaks, bias, and people trusting outputs too much. I would use approved tools, avoid sensitive data, and keep human review for important decisions."
+
+**9. How would you test an AI chatbot?**
+"I would write a set of real questions with correct answers, run them, score correctness and whether the answer is supported by the sources, review the failures, improve, and re-run the same set."
+
+**10. Which AI tools have you used, and for what?** (Be ready with specific, honest examples from your own work.)
+
+## 7. Practice
+
+1. In 5 lines, explain what an LLM is to a manager who is not technical.
+2. Write a prompt that turns messy meeting notes into a summary with decisions, action items and owners. Test it on three different notes. Write down what failed and how you fixed it.
+3. Ask an AI tool a question with a recent fact in it. Does it know? What does that tell you?
+4. List 3 tasks in a college club or office where AI could help, and 3 where it should not be used. Say why.
+5. Make a test set of 10 questions for a chatbot that answers questions about your college rules. What would count as a good answer?
+6. Choose one role from section 2. List the 3 skills you must build and how you will show each one.
+
+## 8. Free learning, checked on 2 Dec 2026 (details can change, so confirm on each site)
+
+- **Anthropic Academy** (free; sign up with an email; start with "Claude 101" or "AI Fluency"): [anthropic.skilljar.com](https://anthropic.skilljar.com/). Reported course counts differ between articles, so look at the catalogue itself.
+- **Google: Introduction to Generative AI** (a short course of about 45 minutes with a free badge, per one roundup).
+- **DeepLearning.AI: Generative AI for Everyone** (a non-technical course; confirm the current listing and level).
+- **LLM Zoomcamp** by DataTalksClub (free; you need Python and the command line; no previous AI or ML experience is needed): [github.com/DataTalksClub/llm-zoomcamp](https://github.com/DataTalksClub/llm-zoomcamp). Start it only after the Python basics are done.
+- **MLOps Zoomcamp** (free, but it expects Python, Docker, the command line and some ML): leave it for later.
