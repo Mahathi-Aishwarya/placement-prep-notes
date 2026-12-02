@@ -50,3 +50,26 @@ Projects are proof of work. The aim is not many projects, it is a few that you c
 **The part that makes it stand out, evaluation:** write 20 to 30 test questions with correct answers; score correctness and whether each answer is supported by its sources; record the failures; change one thing (chunk size, prompt, number of chunks); re-run and compare.
 **Deliverables:** the repository, an evaluation table (before and after), a short "failure analysis", a cost and latency note, a privacy note (what data goes to which service), and a short demo video.
 **Show in interviews:** how you reduced hallucination, how you know it is better, and what you would do before putting it in front of real users.
+
+## 7. N1: Two product teardowns
+
+Pick two apps you use. For each, write 2 pages: who the users are; the main job the app does for them; 3 problems you found (with screenshots); one improvement, with why, how you would measure success (one main metric and one guardrail metric), and the risks.
+
+## 8. N2: One case-study deck
+
+Pick a realistic business problem (a retailer's falling margin, a delivery company's rising cost, a bank's low app usage). Build 6 to 8 slides: the question, an issue tree, 2 or 3 numbers that matter (with your assumptions stated), your recommendation, risks, and next steps. Practise presenting it in 5 minutes.
+
+## 9. Stretch goals (only after the first drives begin)
+
+- Add **Terraform** to P1 (the same server, described as code).
+- Run P2 on **Kubernetes** with Minikube.
+- Add **monitoring** (metrics and alerts) to P1 or P4.
+- **MLOps basics:** version your model, data and experiments.
+- A cloud **certificate** (for example Cloud Practitioner or an AI Practitioner exam). It is optional and is no substitute for projects. Check the current fee on the provider's page.
+
+## 10. How to present the projects
+
+- Pin the 3 or 4 best repositories on your GitHub profile.
+- Put one line per project on your resume: what you built, which tools, and one number.
+- Prepare a 90-second spoken summary for each project (problem, your part, result).
+- Keep every repository clean. Remove secrets, large files and half-finished experiments.
