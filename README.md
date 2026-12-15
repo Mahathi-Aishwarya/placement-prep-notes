@@ -2,7 +2,7 @@
 
 Day-wise notes for campus and off-campus placement preparation, aimed at flexible roles: system engineer and cloud support, technology consulting, business analyst, data, product and AI-related roles
 
-**Sprint:** 2026-12-02 to about 2027-02-23 (12 weeks).
+**Sprint:** 2026-12-15 to about 2027-03-08 (12 weeks).
 
 **Five tracks on weekdays (about 3.5 hours):**
 
